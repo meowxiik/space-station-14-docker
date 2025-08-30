@@ -1,0 +1,3 @@
+services:
+  space-station-14:
+    build: .
